@@ -4,19 +4,30 @@
     <title>Schedule</title>
 
     <style>
-        table {
-            border-spacing: 0;
-        }
-        th {
-            text-transform: uppercase;
-            width: fit-content;
+        body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-        td {
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 20px auto;
+            border: 1px solid #333;
+        }
+        th, td {
+            border: 1px solid #ccc;
             text-align: center;
+            min-width: 110px;
             padding: 10px;
-            border: 1px solid black;
-	        min-width: 100px;
+        }
+        th {
+            background-color: #f4f4f4;
+            text-transform: uppercase;
+        }
+        h1, h2 {
+            margin: 4px 0;
+        }
+        .even {
+            background-color: lightgray;
         }
         #CS36 {
             background-color: #FFA2A2;
@@ -30,7 +41,7 @@
         #E1 {
             background-color: #C4B4FF;
         }
-         #CS36:hover {
+        #CS36:hover {
             background-color: #C11007;
         }
         #CS38:hover {
@@ -42,10 +53,21 @@
         #E1:hover {
             background-color: #7008E7;
         }
+        td:hover a {
+            color: white;
+        }
         a {
-            text-decoration: none;
             color: black;
-            font-family: Arial, Helvetica, sans-serif
+            text-decoration: none;
+            font-weight: 600;
+            font-style: normal;
+            background-color: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        a:visited {
+            color: yellow;
         }
     </style>
 </head>
@@ -78,7 +100,7 @@
         <td rowspan="2"></td>
     </tr><tr>
     </tr>
-    <tr>
+    <tr class="even">
         <td rowspan="2">8:00 AM</td>
         <td></td>
         <td rowspan="2"></td>
@@ -100,7 +122,7 @@
         <td rowspan="2"></td>
     </tr>
     <tr></tr>
-    <tr>
+    <tr class="even">
         <td rowspan="2">10:00 AM</td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
@@ -117,7 +139,7 @@
     </tr>
     <tr></tr>
     <!-- 12:00 PM - 1:00 PM -->
-    <tr>
+    <tr class="even">
         <td rowspan="2">12:00 PM</td>
         <td rowspan="2" colspan="6">LUNCH</td>
     </tr>
@@ -125,15 +147,15 @@
     <!-- 1:00 PM - 3:00 PM -->
     <tr>
         <td rowspan="2">1:00 PM</td>
-        <td rowspan="4" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
+        <td rowspan="5" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
-        <td rowspan="4" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
+        <td rowspan="5" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
     </tr>
     <tr></tr>
-    <tr>
+    <tr class="even">
         <td rowspan="2">2:00 PM</td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
@@ -148,18 +170,16 @@
         <td rowspan="2"></td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
     </tr>
     <tr></tr>
     <!-- 4:00 PM - 6:00 PM -->
-    <tr>
+    <tr class="even">
         <td rowspan="2">4:00 PM</td>
         <td rowspan="2"></td>
-        <td rowspan="4" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
+        <td rowspan="5" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
         <td rowspan="2"></td>
         <td rowspan="2"></td>
-        <td rowspan="4" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
+        <td rowspan="5" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
         <td rowspan="2"></td>
     </tr>
     <tr></tr>
@@ -172,41 +192,15 @@
     </tr>
     <tr></tr>
     <!-- 6:00 PM - 9:00 PM -->
-    <tr>
+    <tr class="even">
         <td rowspan="2">6:00 PM</td>
         <td rowspan="2"></td>
+        <td rowspan="7" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
         <td rowspan="2"></td>
-        <td rowspan="6" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="6" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
+        <td rowspan="7" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
     </tr>
     <tr></tr>
     <tr>
         <td rowspan="2">7:00 PM</td>
         <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td rowspan="2">8:00 PM</td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-    </tr>
-    <tr></tr>
-    <tr>
-        <td>9:00 PM</td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-        <td rowspan="2"></td>
-    </tr>
-    <tr></tr>
-</table>
-</body>
+        <td
