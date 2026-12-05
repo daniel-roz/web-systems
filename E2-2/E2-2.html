@@ -4,33 +4,18 @@
     <title>Schedule</title>
 
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        }
         table {
-            border-collapse: collapse;
-            width: 100%;
-            margin: 25px auto;
-            border: 1px solid #333;
-        }
-        th, td {
-            text-align: center;
-            min-width: 110px;
-            padding: 10px;
-            border-width: 0 1px 0 1px;
-            border-color: gray;
-            border-style: solid;
+            border-spacing: 0;
         }
         th {
-            background-color: blanchedalmond;
             text-transform: uppercase;
-            border-bottom: 1px solid black;
+            width: fit-content;
         }
-        h1, h2 {
-            margin: 4px 0;
-        }
-        .even {
-            background-color: lightgray;
+        td {
+            text-align: center;
+            padding: 10px;
+            border: 1px solid black;
+	    min-width: 100px;
         }
         #CS36 {
             background-color: #FFA2A2;
@@ -44,206 +29,239 @@
         #E1 {
             background-color: #C4B4FF;
         }
-        #CS36:hover {
-            background-color: #C11007;
-        }
-        #CS38:hover {
-            background-color: #178236;
-        }
-        #CCS7:hover {
-            background-color: #1C69A8;
-        }
-        #E1:hover {
-            background-color: #7008E7;
-        }
-        td:hover a {
-            color: white;
-        }
-        a {
-            color: black;
-            text-decoration: none;
-            font-weight: 600;
-            font-style: normal;
-            background-color: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        a:visited {
-            color: blue;
-        }
     </style>
 </head>
 
 <body>
-    <table>
-        <tr>
-            <th colspan="7">
-                <h1>SCHEDULE</h1>
-                <h2>Second Semester, 2026-2027</h2>
-            </th>
-        </tr>
-        <tr>
-            <th>Time/Day</th>
-            <th>Monday</th>
-            <th>Tuesday</th>
-            <th>Wednesday</th>
-            <th>Thursday</th>
-            <th>Friday</th>
-            <th>Saturday</th>
-        </tr>
-        <!-- 7:00 AM - 8:30 AM -->
-        <tr>
-            <td rowspan="2">7:00 AM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr><tr>
-        </tr>
-        <tr class="even">
-            <td rowspan="2">8:00 AM</td>
-            <td></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <!-- 8:30 AM - 12:00 PM -->
-        <tr>
-            <td rowspan="7" id="CS36"><a href="https://soul.su.edu.ph/course/view.php?id=56057">COMPSCI 36 - WEBSYSTEMS AND TECHNOLOGIES</a></td>
-            <td rowspan="7" id="CS36"><a href="https://soul.su.edu.ph/course/view.php?id=56057">COMPSCI 36 - WEBSYSTEMS AND TECHNOLOGIES</a></td>
-        </tr>
-        <tr>
-            <td rowspan="2">9:00 AM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr class="even">
-            <td rowspan="2">10:00 AM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr>
-            <td rowspan="2">11:00 AM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <!-- 12:00 PM - 1:00 PM -->
-        <tr class="even">
-            <td rowspan="2">12:00 PM</td>
-            <td rowspan="2" colspan="6">LUNCH</td>
-        </tr>
-        <tr></tr>
-        <!-- 1:00 PM - 2:30 PM -->
-        <tr>
-            <td rowspan="2">1:00 PM</td>
-            <td rowspan="5" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="5" id="CS38"><a href="https://soul.su.edu.ph/course/view.php?id=56058">COMPSCI 38 - SOFTWARE ENGINEERING 1</a></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr class="even">
-            <td rowspan="2">2:00 PM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr>
-            <td rowspan="2">3:00 PM</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <!-- 4:00 PM - 6:00 PM -->
-        <tr class="even">
-            <td rowspan="2">4:00 PM</td>
-            <td rowspan="2"></td>
-            <td rowspan="5" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="5" id="CCS7"><a href="https://soul.su.edu.ph/course/view.php?id=55921">CCS 7 - TECHNOPRENEURSHIP</a></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr>
-            <td rowspan="2">5:00 PM</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr></tr>
-        <!-- 6:00 PM - 9:00 PM -->
-        <tr class="even">
-            <td rowspan="2">6:00 PM</td>
-            <td></td>
-            <td rowspan="7" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
-            <td rowspan="7" id="E1"><a href="https://soul.su.edu.ph/course/view.php?id=56062">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</a></td>
-            <td></td>
-        </tr>
-        <tr class="even">
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td rowspan="2">7:00 PM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr class="even">
-            <td rowspan="2">8:00 PM</td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-            <td rowspan="2"></td>
-        </tr>
-        <tr></tr>
-        <tr>
-            <td rowspan="2">9:00 PM</td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-        <tr>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-            <td></td>
-        </tr>
-    </table>
+<table>
+    <tr>
+        <th colspan="7">
+            <h1>SCHEDULE</h1>
+            <h2>Second Semester, 2026-2027</h2>
+        </th>
+    </tr>
+    <tr>
+        <th>Time/Day</th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+    </tr>
+    <!-- 7:00 AM - 8:30 AM -->
+    <tr>
+        <td>7:00 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>7:30 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>8:00 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <!-- 8:30 AM - 12:00 PM -->
+    <tr>
+        <td>8:30 AM</td>
+        <td rowspan="7" id="CS36">COMPSCI 36 - WEBSYSTEMS AND TECHNOLOGIES</td>
+        <td></td>
+        <td></td>
+        <td rowspan="7" id="CS36">COMPSCI 36 - WEBSYSTEMS AND TECHNOLOGIES</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>9:00 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>9:30 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>10:00 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>10:30 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>11:00 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>11:30 AM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <!-- 12:00 PM - 1:00 PM -->
+    <tr>
+        <td>12:00 PM</td>
+        <td rowspan="2" colspan="6">LUNCH</td>
+    </tr>
+    <tr>
+        <td>12:30 PM</td>
+    </tr>
+    <!-- 1:00 PM - 3:00 PM -->
+    <tr>
+        <td>1:00 PM</td>
+        <td rowspan="4" id="CS38">COMPSCI 38 - SOFTWARE ENGINEERING 1</td>
+        <td></td>
+        <td></td>
+        <td rowspan="4" id="CS38">COMPSCI 38 - SOFTWARE ENGINEERING 1</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>1:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>2:00 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>2:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <!-- 3:00 PM - 4:00 PM -->
+    <tr>
+        <td>3:00 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>3:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <!-- 4:00 PM - 6:00 PM -->
+    <tr>
+        <td>4:00 PM</td>
+        <td></td>
+        <td rowspan="4" id="CCS7">CCS 7 - TECHNOPRENEURSHIP</td>
+        <td></td>
+        <td></td>
+        <td rowspan="4" id="CCS7">CCS 7 - TECHNOPRENEURSHIP</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>4:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>5:00 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>5:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <!-- 6:00 PM - 9:00 PM -->
+    <tr>
+        <td>6:00 PM</td>
+        <td></td>
+        <td></td>
+        <td rowspan="6" id="E1">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</td>
+        <td></td>
+        <td></td>
+        <td rowspan="6" id="E1">COMPSCI E1 - PROFESSIONAL ELECTIVE 1</td>
+    </tr>
+    <tr>
+        <td>6:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>7:00 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>7:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>8:00 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>8:30 PM</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    </tr>
+</table>
 </body>
