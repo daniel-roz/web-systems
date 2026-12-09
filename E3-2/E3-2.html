@@ -1,4 +1,4 @@
-<!DOCTYPE html> 
+<!DOCTYPE html>
 <head>
     <title>First Crack</title>
     <style>
@@ -6,25 +6,30 @@
             background-color: ivory;
             margin: 0;
             padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
         }
         header {
             position: fixed;
             background-color: #4D301B;
             width: 100%;
             padding: 5px 15px;
+            z-index: 1;
         }
         h1 {
-            color: #E0CD95;
+            color: ivory;
         }
-        div {
+        #container {
             width: fit-content;
             height: fit-content;
+            position: relative;
+            z-index: 0;
         }
         img {
             width: 100%;
             height: 400px;
         }
         section {
+            position: relative;
             width: 70%;
         }
         section > div {
@@ -38,11 +43,17 @@
             width: 59%;
         }
         aside {
+            position: relative;
             width: 30%;
             float: right;
         }
         footer {
             background-color: #4D301B;
+            height: fit-content;
+            clear: both;
+            padding: 10px;
+            text-align: center;
+            color: ivory;
         }
     </style>
 </head>
@@ -53,7 +64,7 @@
     </header>
     <img src="https://ultrawidewallpapers.com/wp-content/uploads/2015/09/coffee-beans-3440x1440.jpg">
 
-    <div>
+    <div id="container">
         <section>
             <div id="col1">
                 <h2>The Beans</h2>
@@ -80,7 +91,7 @@
                     <li>Bloom: Pour 45g of water, swirl gently to wet all grounds, and wait 30 seconds for CO2 to escape.</li>
                     <li>Main Pour: Pour in slow, concentric circles up to 240g by the 1:30 mark. Let it draw down completely by 2:45.</li>
                 </ol>
-                
+
                 <h3>Troubleshooting: Sour vs. Bitter Cups</h3>
                 <p>Taste tells you exactly how to adjust your grinder on the next brew:</p>
                 <ul>
@@ -98,13 +109,13 @@
             <blockquote>"Buy whole bean. Grind sixty seconds before you brew. Everything else is secondary."</blockquote>
             <h3>About This Blog</h3>
             <p>Brewed in a small kitchen with a burr grinder, a scale, and too many bags of single-origin beans. Honest tasting notes and repeatable recipes—no pretension.</p>
-        
+
             <h4>Bean of the Week</h4>
             <p><b>Ethiopia Yirgacheffe — Worka Sakaro</b></p>
             <ol>
-                <li>Roast Level: Light</li> 
+                <li>Roast Level: Light</li>
                 <li>Process: Washed</li>
-                <li>Elevation: 2,150 MASL</li>  
+                <li>Elevation: 2,150 MASL</li>
                 <li>Tasting Notes: Jasmine, bergamot, white peach</li>
                 <li>Brewed On: Hario V60 or Kalita Wave</li>
             </ol>
